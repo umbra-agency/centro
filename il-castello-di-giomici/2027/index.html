@@ -753,7 +753,7 @@ var MN=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto
 var MNE=['January','February','March','April','May','June','July','August','September','October','November','December'];
 var DW=['L','M','M','G','V','S','D'],DWE=['M','T','W','T','F','S','S'];
 function dal(d){return LANG==='en'?'from '+fmt(d):([1,8,11].indexOf(d.getDate())>=0?'dall\u2019':'dal ')+fmt(d)}
-function al(d){return LANG==='en'?'to '+fmt(d):([1,8,11].indexOf(d.getDate())>=0?'all\u2019':'al ')+fmt(d)}
+function alD(d){return LANG==='en'?'to '+fmt(d):([1,8,11].indexOf(d.getDate())>=0?'all\u2019':'al ')+fmt(d)}
 function fmt(d){return d.getDate()+' '+(LANG==='en'?MNE[d.getMonth()].slice(0,3):MN[d.getMonth()].slice(0,3))}
 function nights(){return S.s&&S.e?Math.round((S.e-S.s)/864e5):0}
 function drawCal(){var cal=$('#cal');cal.innerHTML='';
@@ -822,7 +822,7 @@ function render(){
 var typT;
 function writeReq(sel,g,n){
   var names=sel.map(function(id){return A.find(function(a){return a.id===id}).n});
-  var dates=S.s&&S.e?dal(S.s)+' '+al(S.e)+' '+S.e.getFullYear()+' ('+n+T(n===1?' notte':' notti',n===1?' night':' nights')+')':T('date da definire','dates to be set');
+  var dates=S.s&&S.e?dal(S.s)+' '+alD(S.e)+' '+S.e.getFullYear()+' ('+n+T(n===1?' notte':' notti',n===1?' night':' nights')+')':T('date da definire','dates to be set');
   var who=S.ad+' '+T(S.ad===1?'adulto':'adulti',S.ad===1?'adult':'adults')+(S.ch?T(' e '+S.ch+(S.ch===1?' bambino':' bambini'),' and '+S.ch+(S.ch===1?' child':' children')):'')+(S.pet?T(', con un animale',', with a pet'):'');
   var al=names.length?(names.length>1?T('alloggi ','units ')+names.join(' + '):(A.find(function(a){return a.n===names[0]}).w==='castello'?T('camera ','room '):T('appartamento ','apartment '))+names[0]):T('alloggio da consigliare','to be suggested');
   $('#sumtxt').textContent=T('Soggiorno ','Stay ')+dates+', '+who+', '+al+'.';
