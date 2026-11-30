@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Castello di Giomici · Camere e appartamenti in un castello dell'XI secolo</title>
+<meta name="description" content="Camere nel castello e appartamenti nel borgo, tra Assisi, Gubbio e Perugia. Componete il soggiorno e scrivete direttamente al castello. Anteprima Umbra.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3eee4">
+<meta property="og:title" content="Castello di Giomici · Anteprima 2027">
+<meta property="og:description" content="Dormire dentro un castello dell'XI secolo. Componete il soggiorno.">
+<meta property="og:image" content="../media/foto-637f1889d1.webp">
+<link rel="preload" href="f/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="f/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../media/foto-637f1889d1.webp" as="image">
+<style>
+@font-face{font-family:"Fraunces";src:url(f/fraunces-latin-opsz-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(f/fraunces-latin-opsz-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken";src:url(f/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --lime:#f3eee4;--lime2:#ebe4d6;--lime3:#ddd3c0;--paper:#fbf8f2;
+  --ink:#1d2116;--ink2:#353a2c;--olive:#4f5b33;--olive2:#6c7a45;
+  --terra:#b4532c;--terra2:#c96a40;--sky:#a9c0cf;--night:#141a24;
+  --mute:rgba(29,33,22,.66);--mute2:rgba(29,33,22,.46);--line:rgba(29,33,22,.13);
+  --lmute:rgba(251,248,242,.72);--lline:rgba(251,248,242,.18);
+  --serif:"Fraunces",Georgia,serif;--sans:"Hanken",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);--ease2:cubic-bezier(.7,0,.3,1);
+  --pad:clamp(20px,5vw,72px);--max:1340px;--r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--lime);color:var(--ink);font:400 16.5px/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--terra);color:var(--paper)}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.lab{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.kick{display:inline-flex;align-items:center;gap:10px;color:var(--terra)}
+.kick:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.d1{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(46px,7.6vw,128px);line-height:.95;letter-spacing:-.035em}
+.d2{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 120;font-size:clamp(38px,5.2vw,84px);line-height:1;letter-spacing:-.03em}
+.d3{font-family:var(--serif);font-weight:400;font-variation-settings:"opsz" 60;font-size:clamp(26px,2.6vw,40px);line-height:1.08;letter-spacing:-.015em}
+.d1 em,.d2 em,.d3 em{font-style:italic;color:var(--terra)}
+.lead{font-size:clamp(17px,1.3vw,20px);line-height:1.6;color:var(--mute);max-width:54ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:14.5px;letter-spacing:.01em;transition:transform .4s var(--ease),background .3s,color .3s,box-shadow .4s;white-space:nowrap}
+.btn-terra{background:var(--terra);color:var(--paper);box-shadow:0 10px 24px -10px rgba(180,83,44,.7)}
+.btn-terra:hover{background:var(--terra2);transform:translateY(-2px)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:var(--ink2);transform:translateY(-2px)}
+.btn-line{border:1.5px solid var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink)}
+.bchip{display:inline-flex;align-items:center;gap:7px;height:26px;padding:0 11px 0 4px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--olive);white-space:nowrap;vertical-align:middle}
+.bchip:before{content:"B";display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--olive);color:#fff;font-size:10.5px;letter-spacing:0}
+
+/* intro: sunrise */
+#intro{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:var(--lime);overflow:hidden}
+#intro .half{position:absolute;left:0;right:0;height:50%;background:var(--lime);transition:transform 1.2s var(--ease2)}
+#intro .t{top:0}#intro .b{bottom:0;background:var(--lime2)}
+#intro.out .t{transform:translateY(-100%)}#intro.out .b{transform:translateY(100%)}
+#intro .c{position:relative;z-index:2;text-align:center;transition:opacity .5s}
+#intro.out .c{opacity:0}
+#intro .sun{width:84px;height:42px;margin:0 auto 26px;position:relative;overflow:hidden;border-bottom:1.5px solid var(--ink)}
+#intro .sun i{position:absolute;left:50%;top:100%;width:56px;height:56px;margin-left:-28px;border-radius:50%;background:var(--terra);animation:rise 1.6s .2s var(--ease) forwards}
+@keyframes rise{to{top:14px}}
+#intro .k1{color:var(--mute2);opacity:0;animation:up .8s .5s var(--ease) forwards}
+#intro .k2{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(42px,6vw,82px);letter-spacing:-.03em;line-height:1;margin:14px 0;opacity:0;animation:up 1s .7s var(--ease) forwards}
+#intro .k3{color:var(--terra);opacity:0;animation:up .8s 1s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#intro.out{pointer-events:none}
+
+/* header */
+.hdr{position:fixed;left:0;right:0;top:0;z-index:80;transition:transform .5s var(--ease)}
+.hdr-in{margin:12px auto 0;max-width:calc(var(--max) - 20px);width:calc(100% - 24px);height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 10px 0 20px;border-radius:999px;transition:background .4s,box-shadow .4s}
+.hdr.solid .hdr-in{background:rgba(251,248,242,.82);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 10px 30px -16px rgba(29,33,22,.35),inset 0 0 0 1px rgba(29,33,22,.06)}
+.hdr.hide{transform:translateY(-120%)}
+.logo{display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:var(--serif);font-weight:500;font-size:21px;letter-spacing:-.01em}
+.logo span{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mute2)}
+.nav{display:flex;gap:4px}
+.nav a{padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mute);transition:background .3s,color .3s}
+.nav a:hover{background:rgba(29,33,22,.06);color:var(--ink)}
+.hdr-r{display:flex;align-items:center;gap:8px}
+.lang{display:flex;align-items:center;height:40px;border-radius:999px;border:1px solid var(--line);padding:3px;font-size:12px;font-weight:800;position:relative}
+.lang button{height:32px;padding:0 10px;border-radius:999px;transition:background .3s,color .3s}
+.lang button.on{background:var(--ink);color:var(--paper)}
+.lang .tip{position:absolute;top:46px;right:0;background:var(--ink);color:var(--paper);font-size:11px;font-weight:600;white-space:nowrap;padding:6px 10px;border-radius:8px;opacity:0;transform:translateY(-4px);transition:all .3s;pointer-events:none}
+.lang:hover .tip{opacity:1;transform:none}
+.hdr .btn{height:44px;padding:0 20px;font-size:13.5px}
+
+/* hero */
+.hero{position:relative;padding:118px 0 0;min-height:100vh;display:flex;flex-direction:column;overflow-x:clip}
+.hero>.wrap{width:100%}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;color:var(--mute)}
+.hero-word{font-family:var(--serif);font-weight:600;font-variation-settings:"opsz" 144;font-size:clamp(84px,24.5vw,420px);line-height:.8;letter-spacing:-.06em;margin:8px 0 0 -.04em;background:url(../media/foto-637f1889d1.webp) 50% 40%/cover;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;white-space:nowrap;user-select:none;will-change:background-position;filter:saturate(1.08) contrast(1.05)}
+.hero-word.fallback{color:var(--ink);-webkit-text-fill-color:var(--ink)}
+.hero-sub{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end;margin-top:clamp(18px,2.4vw,34px)}
+.hero-sub .d3 em{color:var(--terra)}
+.hero-sub p{color:var(--mute);max-width:44ch}
+.hero-img{position:relative;margin-top:clamp(30px,4vw,54px);height:min(78vh,820px);border-radius:var(--r);overflow:hidden}
+.hero-img img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;will-change:transform}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(10,12,8,.45))}
+
+/* booking dock */
+.dock{position:relative;z-index:5;margin:-48px auto 0;width:min(1040px,calc(100% - 40px));background:var(--paper);border-radius:999px;box-shadow:0 30px 60px -30px rgba(29,33,22,.45),0 0 0 1px rgba(29,33,22,.06);display:grid;grid-template-columns:1.2fr 1.2fr 1fr auto;align-items:center;padding:8px}
+.dock .f{padding:8px 22px;border-right:1px solid var(--line);cursor:pointer;border-radius:999px;transition:background .3s}
+.dock .f:hover{background:var(--lime)}
+.dock .f:nth-child(3){border-right:0}
+.dock .f small{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mute2)}
+.dock .f b{font-weight:600;font-size:15.5px}
+.dock .btn{height:58px;padding:0 30px}
+.dock-note{text-align:center;color:var(--mute2);font-size:13px;margin-top:14px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln>span{display:block;transform:translateY(102%);transition:transform 1.1s var(--ease)}
+.in .ln>span,.ln.in>span{transform:none}
+.zoom{overflow:hidden;border-radius:var(--r)}
+.zoom img{transform:scale(1.15);transition:transform 1.8s var(--ease)}
+.zoom.in img{transform:scale(1)}
+
+/* facts */
+.facts{padding:clamp(100px,12vw,170px) 0 clamp(60px,8vw,100px)}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(40px,5vw,70px)}
+.fact{background:var(--paper);border-radius:var(--r);padding:26px 24px 24px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 0 0 1px rgba(29,33,22,.05)}
+.fact b{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(54px,5.4vw,84px);line-height:.9;letter-spacing:-.04em;color:var(--olive)}
+.fact span{color:var(--mute);font-size:15px}
+
+/* map */
+.map{padding:clamp(60px,8vw,110px) 0 clamp(100px,12vw,160px)}
+.map-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(20px,3vw,44px);align-items:start;margin-top:44px}
+.map-box{position:relative;background:#e7dfcf;border-radius:var(--r);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(29,33,22,.06)}
+.map-box svg{display:block;width:100%;height:auto}
+.pin{cursor:pointer}
+.pin circle.o{fill:var(--paper);stroke:var(--ink);stroke-width:1.5;transition:all .35s var(--ease)}
+.pin text{font:800 11px var(--sans);fill:var(--ink);pointer-events:none}
+.pin:hover circle.o,.pin.on circle.o{fill:var(--terra);stroke:var(--terra)}
+.pin:hover text,.pin.on text{fill:#fff}
+.pin .pulse{fill:none;stroke:var(--terra);stroke-width:1.5;opacity:0}
+.pin.on .pulse{animation:pulse 1.8s infinite}
+@keyframes pulse{0%{r:14;opacity:.8}100%{r:30;opacity:0}}
+.map-filter{display:flex;gap:6px;position:absolute;left:14px;top:14px;background:rgba(251,248,242,.9);backdrop-filter:blur(8px);border-radius:999px;padding:4px}
+.map-filter button{height:34px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:700;color:var(--mute)}
+.map-filter button.on{background:var(--ink);color:var(--paper)}
+.map-note{position:absolute;right:14px;bottom:12px;font-size:11px;color:var(--mute2)}
+.card{background:var(--paper);border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -40px rgba(29,33,22,.5),0 0 0 1px rgba(29,33,22,.05)}
+.card .ph{position:relative;aspect-ratio:4/3;background:var(--lime3);overflow:hidden}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform 1.2s var(--ease)}
+.card .ph .nav2{position:absolute;bottom:12px;right:12px;display:flex;gap:6px}
+.card .ph .nav2 button{width:38px;height:38px;border-radius:50%;background:rgba(251,248,242,.92);font-weight:800}
+.card .ph .cnt{position:absolute;bottom:14px;left:14px;font-size:12px;font-weight:700;color:#fff;background:rgba(0,0,0,.35);padding:4px 10px;border-radius:999px}
+.card .ph .nf{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:var(--mute);font-size:14px}
+.card .bd{padding:22px 24px 24px}
+.card .wh{color:var(--terra)}
+.card h3{font-family:var(--serif);font-weight:400;font-variation-settings:"opsz" 72;font-size:34px;line-height:1;letter-spacing:-.02em;margin:8px 0 10px}
+.card p{color:var(--mute);font-size:15px}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.specs div{background:var(--lime);border-radius:12px;padding:10px 12px}
+.specs small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mute2)}
+.specs b{font-size:13.5px;font-weight:600}
+.card .acts{display:flex;gap:8px;flex-wrap:wrap}
+.card .acts .btn{height:46px;padding:0 18px;font-size:13.5px}
+
+/* configurator */
+.cfg{background:var(--ink);color:var(--paper);padding:clamp(100px,12vw,170px) 0 clamp(90px,10vw,140px);border-radius:clamp(26px,3vw,44px) clamp(26px,3vw,44px) 0 0;position:relative}
+.cfg .d2 em{color:#e39a6f}
+.cfg .lead{color:var(--lmute)}
+.cfg-head{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.cfg .bchip{background:rgba(255,255,255,.08);border-color:var(--lline);color:#d5e0b4}
+.cfg .bchip:before{background:#b9c98a;color:var(--ink)}
+.ai{margin-top:44px;border-radius:var(--r);background:linear-gradient(135deg,rgba(185,201,138,.14),rgba(227,154,111,.10));box-shadow:inset 0 0 0 1px var(--lline);padding:18px}
+.ai-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.ai-top .lab{color:var(--lmute)}
+.ai form{display:flex;gap:10px;background:rgba(0,0,0,.22);border-radius:999px;padding:6px 6px 6px 20px}
+.ai input{flex:1;min-width:0;background:none;border:0;outline:0;font-size:16px;color:var(--paper)}
+.ai input::placeholder{color:rgba(251,248,242,.45)}
+.ai form .btn{height:46px;padding:0 22px}
+.ai-sugg{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ai-sugg button{font-size:13px;color:var(--lmute);padding:7px 13px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--lline);transition:all .3s;text-align:left}
+.ai-sugg button:hover{color:var(--paper);box-shadow:inset 0 0 0 1px rgba(251,248,242,.5)}
+.ai-out{display:none;gap:12px;align-items:flex-start;margin-top:16px;font-size:15.5px;line-height:1.55}
+.ai-out.on{display:flex}
+.ai-out .av{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#b9c98a;color:var(--ink);display:grid;place-items:center;font-weight:900;font-family:var(--serif)}
+.ai-out .dots{display:inline-flex;gap:4px;padding-top:12px}
+.ai-out .dots i{width:6px;height:6px;border-radius:50%;background:#b9c98a;animation:dot 1s infinite}
+.ai-out .dots i:nth-child(2){animation-delay:.15s}.ai-out .dots i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,100%{opacity:.25}50%{opacity:1;transform:translateY(-3px)}}
+.cfg-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,2.4vw,36px);margin-top:22px;align-items:start}
+.box{background:rgba(251,248,242,.05);box-shadow:inset 0 0 0 1px var(--lline);border-radius:var(--r);padding:clamp(18px,2vw,26px)}
+.step{padding:16px 0;border-bottom:1px solid var(--lline)}
+.step:first-child{padding-top:2px}.step:last-child{border-bottom:0;padding-bottom:2px}
+.step-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.step-h .lab{color:var(--lmute)}
+.step-h output{font-family:var(--serif);font-size:22px;font-variation-settings:"opsz" 40}
+.cal{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cal-m h4{font-family:var(--serif);font-weight:400;font-size:18px;margin-bottom:8px;text-transform:capitalize}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:13px}
+.cal-g span{color:rgba(251,248,242,.4);font-size:10.5px;font-weight:800;padding:4px 0}
+.cal-g button{height:34px;border-radius:9px;font-weight:600;transition:background .2s,color .2s}
+.cal-g button:hover:not(:disabled){background:rgba(251,248,242,.12)}
+.cal-g button:disabled{opacity:.22;cursor:default}
+.cal-g button.in{background:rgba(227,154,111,.22);border-radius:0}
+.cal-g button.s,.cal-g button.e{background:#e39a6f;color:var(--ink)}
+.cal-g button.s{border-radius:9px 0 0 9px}.cal-g button.e{border-radius:0 9px 9px 0}
+.cal-g button.s.e{border-radius:9px}
+.cal-nav{display:flex;gap:6px}
+.cal-nav button{width:32px;height:32px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--lline)}
+.steppers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stp{display:flex;align-items:center;justify-content:space-between;background:rgba(0,0,0,.2);border-radius:14px;padding:8px 8px 8px 14px}
+.stp small{display:block;font-size:12px;color:var(--lmute)}
+.stp b{font-family:var(--serif);font-size:24px;font-weight:400;min-width:28px;text-align:center}
+.stp .ctrls{display:flex;align-items:center;gap:6px}
+.stp button{width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--lline);font-size:18px;line-height:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{height:38px;padding:0 15px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--lmute);box-shadow:inset 0 0 0 1px var(--lline);transition:all .3s var(--ease)}
+.chips button.on{background:var(--paper);color:var(--ink);box-shadow:none}
+.res{display:flex;flex-direction:column;gap:12px}
+.ri{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center;background:rgba(251,248,242,.05);box-shadow:inset 0 0 0 1px var(--lline);border-radius:18px;padding:10px;cursor:pointer;transition:box-shadow .3s,background .3s,transform .5s var(--ease),opacity .5s}
+.ri:hover{background:rgba(251,248,242,.08)}
+.ri.on{box-shadow:inset 0 0 0 2px #e39a6f;background:rgba(227,154,111,.08)}
+.ri.out{opacity:.38}
+.ri .im{width:96px;height:76px;border-radius:12px;overflow:hidden;background:#2b3022}
+.ri .im img{width:100%;height:100%;object-fit:cover}
+.ri h4{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.1}
+.ri p{font-size:13px;color:var(--lmute);margin-top:2px}
+.ri .why{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.ri .why i{font-style:normal;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:rgba(185,201,138,.16);color:#d5e0b4}
+.ri .why i.no{background:rgba(227,154,111,.14);color:#f0b694}
+.ri .sc{text-align:right;padding-right:6px}
+.ri .sc b{display:block;font-family:var(--serif);font-size:28px;font-weight:300;line-height:1}
+.ri .sc small{font-size:10.5px;color:var(--lmute);font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.combo{background:rgba(185,201,138,.1);box-shadow:inset 0 0 0 1px rgba(185,201,138,.35);border-radius:18px;padding:14px 16px;font-size:14px;display:none}
+.combo.on{display:block}
+.combo b{color:#d5e0b4}
+.sum{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wa{background:#0b141a;border-radius:20px;padding:14px;position:relative;overflow:hidden}
+.wa-h{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:12px}
+.wa-h i{width:32px;height:32px;border-radius:50%;background:var(--olive);display:grid;place-items:center;font-style:normal;font-family:var(--serif);font-size:15px}
+.wa-h b{font-size:13.5px}.wa-h small{display:block;font-size:11px;color:rgba(255,255,255,.5)}
+.bub{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:10px 12px;font-size:13px;line-height:1.45;white-space:pre-wrap;margin-left:18px;position:relative;min-height:60px}
+.bub small{display:block;text-align:right;font-size:10px;color:rgba(233,237,239,.6);margin-top:4px}
+.typing{display:inline-flex;gap:3px}.typing i{width:5px;height:5px;border-radius:50%;background:#e9edef;animation:dot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+.sum-r{display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.sum-r .tot{background:var(--paper);color:var(--ink);border-radius:20px;padding:16px 18px}
+.sum-r .tot .lab{color:var(--terra)}
+.sum-r .tot p{font-family:var(--serif);font-size:19px;line-height:1.3;margin-top:6px}
+.sum-r .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sum-r .btns .btn{height:48px;padding:0 12px;font-size:13.5px}
+.sum-r .btns .btn-ghost{box-shadow:inset 0 0 0 1px var(--lline);color:var(--paper)}
+.sum-r .btns .btn-ghost:hover{box-shadow:inset 0 0 0 1px var(--paper)}
+.demo{font-size:12px;color:rgba(251,248,242,.5);margin-top:12px}
+.saved{display:none;margin-top:18px;padding:12px 16px;border-radius:14px;background:rgba(185,201,138,.12);box-shadow:inset 0 0 0 1px rgba(185,201,138,.35);font-size:14px}
+.saved.on{display:block}
+
+/* day cycle */
+.day{position:relative;height:460vh}
+.day-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:var(--paper)}
+.sky{position:absolute;inset:0;transition:none}
+.stars{position:absolute;inset:0;opacity:0;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 32% 8%,#fff,transparent),radial-gradient(1.3px 1.3px at 58% 22%,#fff,transparent),radial-gradient(1px 1px at 76% 12%,#fff,transparent),radial-gradient(1.4px 1.4px at 88% 30%,#fff,transparent),radial-gradient(1px 1px at 22% 36%,#fff,transparent),radial-gradient(1px 1px at 46% 40%,#fff,transparent),radial-gradient(1.2px 1.2px at 66% 6%,#fff,transparent),radial-gradient(1px 1px at 8% 44%,#fff,transparent),radial-gradient(1px 1px at 94% 52%,#fff,transparent)}
+.orb{position:absolute;width:clamp(60px,7vw,110px);height:clamp(60px,7vw,110px);border-radius:50%;left:0;top:0;will-change:transform}
+.orb.sun{background:radial-gradient(circle,#fff6dc 0%,#ffd98a 45%,#ffb25e 70%,rgba(255,178,94,0) 72%);box-shadow:0 0 120px 40px rgba(255,200,120,.35)}
+.orb.moon{background:radial-gradient(circle at 40% 40%,#fbf6e8,#dcd4c0 70%);box-shadow:0 0 80px 10px rgba(240,235,220,.18);opacity:0}
+.hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%}
+.day-txt{position:absolute;left:var(--pad);top:clamp(100px,16vh,170px);width:min(520px,44vw);z-index:3}
+.day-txt .clock{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(76px,10vw,168px);line-height:.85;letter-spacing:-.05em}
+.day-txt .cap{position:relative;min-height:9em;margin-top:18px}
+.day-txt .cap div{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.day-txt .cap div.on{opacity:1;transform:none}
+.day-txt h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.4vw,36px);line-height:1.1;margin-bottom:8px}
+.day-txt p{opacity:.82;max-width:42ch}
+.day-ph{position:absolute;right:var(--pad);top:clamp(100px,16vh,170px);width:clamp(220px,26vw,380px);aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;z-index:3;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+.day-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .9s var(--ease),transform 2s var(--ease)}
+.day-ph img.on{opacity:1;transform:none}
+.day-bar{position:absolute;left:var(--pad);right:var(--pad);bottom:26px;z-index:3;display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:.1em}
+.day-bar span{opacity:.45;transition:opacity .4s}
+.day-bar span.on{opacity:1}
+
+/* services */
+.svc{padding:clamp(100px,12vw,170px) 0}
+.svc-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.pool{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.pool img{position:absolute;inset:0;width:100%;height:118%;object-fit:cover;will-change:transform}
+.pool .tag{position:absolute;left:18px;bottom:18px;background:var(--paper);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700}
+.svc-list{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin-top:30px}
+.svc-list div{padding:14px 0;border-top:1px solid var(--line)}
+.svc-list b{display:block;font-weight:700;font-size:15px}
+.svc-list span{font-size:13.5px;color:var(--mute)}
+
+/* weddings band */
+.wed{padding:0 0 clamp(100px,12vw,160px)}
+.wed-box{position:relative;border-radius:clamp(22px,3vw,40px);overflow:hidden;min-height:560px;display:flex;align-items:flex-end;color:var(--paper)}
+.wed-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wed-box:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,17,10,.78),rgba(15,17,10,.15))}
+.wed-in{position:relative;z-index:2;padding:clamp(28px,4vw,60px);max-width:640px}
+.wed-in .d2 em{color:#f0b694}
+.wed-in p{color:var(--lmute);margin:16px 0 22px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tags span{font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--lline)}
+
+/* history strip */
+.hs{padding:clamp(40px,6vw,80px) 0 clamp(100px,12vw,160px)}
+.hs-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.hs-row .it{border-top:2px solid var(--ink);padding-top:16px}
+.hs-row .it b{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(48px,4.4vw,70px);line-height:1;letter-spacing:-.04em;color:var(--terra)}
+.hs-row .it p{color:var(--mute);margin-top:8px;font-size:15px}
+
+/* contact */
+.ct{background:var(--paper);padding:clamp(100px,12vw,160px) 0 clamp(70px,8vw,110px);text-align:center;border-radius:clamp(26px,3vw,44px) clamp(26px,3vw,44px) 0 0}
+.ct .lead{margin:20px auto 34px}
+.ct-acts{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.ct-info{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px;text-align:left}
+.ct-info div{background:var(--lime);border-radius:18px;padding:18px 20px}
+.ct-info small{display:block;color:var(--mute2);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.ct-info a,.ct-info p{font-weight:600;font-size:15px}
+footer{background:var(--paper);padding:20px 0 110px;font-size:13px;color:var(--mute2)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:20px}
+
+/* A/B */
+.abpill{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:12px;height:48px;padding:0 6px 0 18px;border-radius:999px;background:rgba(29,33,22,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--lmute);font-size:13px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transition:transform .6s var(--ease)}
+.abpill.hide{transform:translate(-50%,160%)}
+.abpill b{color:var(--paper)}
+.abpill button{height:36px;padding:0 15px;border-radius:999px;background:var(--paper);color:var(--ink);font-weight:800;font-size:12.5px}
+.abd{position:fixed;inset:0;z-index:200;background:rgba(15,17,10,.5);display:grid;place-items:end center;opacity:0;pointer-events:none;transition:opacity .4s}
+.abd.on{opacity:1;pointer-events:auto}
+.abd-box{width:min(780px,100%);max-height:90vh;overflow:auto;background:var(--paper);border-radius:28px 28px 0 0;padding:28px clamp(20px,3vw,40px) 32px;transform:translateY(40px);transition:transform .6s var(--ease)}
+.abd.on .abd-box{transform:none}
+.abd .x{float:right;width:40px;height:40px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line);font-size:20px}
+.abd-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.abc{background:var(--lime);border-radius:20px;padding:20px}
+.abc.b{background:var(--ink);color:var(--paper)}
+.abc .p{font-family:var(--serif);font-weight:300;font-size:46px;line-height:1;letter-spacing:-.03em;margin:6px 0 12px}
+.abc ul{list-style:none;font-size:14px}
+.abc li{padding:8px 0;border-top:1px solid var(--line)}
+.abc.b li{border-color:var(--lline)}
+.toast{position:fixed;left:50%;bottom:80px;transform:translate(-50%,30px);opacity:0;visibility:hidden;z-index:210;background:var(--ink);color:var(--paper);padding:13px 20px;border-radius:999px;font-size:14px;font-weight:600;transition:all .5s var(--ease)}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1080px){
+  .nav{display:none}
+  .cfg-grid,.map-grid{grid-template-columns:1fr}
+  .hdr .btn{display:none}
+}
+@media (max-width:860px){
+  .day-txt{width:auto}
+  .hero-word{font-size:31vw;margin-top:14px}
+  .hero{padding-top:96px;min-height:0}
+  .hero-sub,.cfg-head,.svc-grid{grid-template-columns:1fr}
+  .hero-img{height:62vh}
+  .dock{grid-template-columns:1fr 1fr;border-radius:26px;margin-top:-60px;gap:4px}
+  .dock .f{border-right:0;padding:10px 14px;border-radius:16px;background:var(--lime)}
+  .dock .f:nth-child(3){grid-column:1/-1}
+  .dock .btn{grid-column:1/-1;height:54px}
+  .facts-grid{grid-template-columns:1fr 1fr}
+  .fact{min-height:170px}
+  .cal{grid-template-columns:1fr}.cal-m+.cal-m{display:none}
+  .sum{grid-template-columns:1fr}
+  .ri{grid-template-columns:72px 1fr auto}.ri .im{width:72px;height:64px}
+  .day-ph{display:none}
+  .day-txt{right:var(--pad)}
+  .svc-list{grid-template-columns:1fr}
+  .hs-row,.ct-info{grid-template-columns:1fr}
+  .abd-grid{grid-template-columns:1fr}
+  .abx{display:none}.abpill{font-size:12.5px;white-space:nowrap}
+  .logo span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv,.ln>span,.zoom img{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+
+<div id="intro" role="presentation">
+  <div class="half t"></div><div class="half b"></div>
+  <div class="c">
+    <div class="sun"><i></i></div>
+    <div class="lab k1">Umbra presenta</div>
+    <div class="k2">Castello di Giomici</div>
+    <div class="lab k3">Anteprima riservata · 2027</div>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="#top"><b>Giomici</b><span>Castello · Valfabbrica</span></a>
+    <nav class="nav"><a href="#borgo" data-en="The village">Il borgo</a><a href="#componi" data-en="Plan your stay">Componi il soggiorno</a><a href="#giornata" data-en="A day here">Una giornata</a><a href="#matrimoni" data-en="Weddings">Matrimoni</a><a href="#contatti" data-en="Contact">Contatti</a></nav>
+    <div class="hdr-r">
+      <div class="lang" id="lang"><button class="on" data-l="it">IT</button><button data-l="en">EN</button><span class="tip">Versione inglese · offerta B</span></div>
+      <a class="btn btn-terra" href="#componi" data-en="Check availability">Verifica disponibilità</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-top lab"><span data-en="Valfabbrica · between Assisi, Gubbio and Perugia">Valfabbrica · tra Assisi, Gubbio e Perugia</span><span data-en="Since the 11th century">Dall'XI secolo</span></div>
+    <div class="hero-word" id="hword" aria-label="Giomici">Giomici</div>
+    <div class="hero-sub">
+      <h1 class="d3"><span data-en="Sleep <em>inside</em> an eleventh-century castle.">Dormire <em>dentro</em> un castello dell'XI secolo.</span></h1>
+      <p data-en="Rooms inside the walls, apartments in the village, the pool facing the hills. The Franciscan Way runs just below.">Camere dentro le mura, appartamenti nel borgo, la piscina davanti alle colline. Sotto, passa il Sentiero Francescano.</p>
+    </div>
+  </div>
+  <div class="wrap"><div class="hero-img" id="heroimg"><img src="../media/foto-d839b0eebc.webp" alt="Il Castello di Giomici visto dall'alto, con la piazzetta e i tetti"></div></div>
+  <div class="dock" id="dock">
+    <div class="f" data-go="cal"><small data-en="Arrival – departure">Arrivo – partenza</small><b id="dkd" data-en="Choose dates">Scegliete le date</b></div>
+    <div class="f" data-go="ppl"><small data-en="Guests">Ospiti</small><b id="dkg">2 adulti</b></div>
+    <div class="f" data-go="pref"><small data-en="Where">Dove</small><b id="dkw" data-en="You tell us">Consigliateci voi</b></div>
+    <a class="btn btn-terra" href="#componi" data-en="Plan the stay">Componi il soggiorno</a>
+  </div>
+  <p class="dock-note" data-en="Direct request, no booking fees · reply on WhatsApp or by email">Richiesta diretta, senza commissioni · risposta su WhatsApp o per email</p>
+</section>
+
+<section class="facts">
+  <div class="wrap">
+    <div class="kick lab rv" data-en="Giomici in four numbers">Giomici in quattro numeri</div>
+    <h2 class="d2 rv" style="margin-top:20px;max-width:15ch" data-en="Nine hundred years, <em>one hill.</em>">Novecento anni, <em>una collina.</em></h2>
+    <div class="facts-grid">
+      <div class="fact rv"><b>1160</b><span data-en="The first document on the castle: a bull by Frederick Barbarossa.">Il primo documento sul castello: una bolla di Federico Barbarossa.</span></div>
+      <div class="fact rv"><b>3</b><span data-en="Room types inside the castle: Deluxe, Superior, Family.">Tipi di camera nel castello: Deluxe, Superior, Family.</span></div>
+      <div class="fact rv"><b>5</b><span data-en="Apartments in the village, a few steps from the walls.">Appartamenti nel borgo, a pochi passi dalle mura.</span></div>
+      <div class="fact rv"><b>8</b><span data-en="Guests in the Castello apartment, on three levels.">Ospiti nell'appartamento Castello, su tre livelli.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="map" id="borgo">
+  <div class="wrap">
+    <div class="kick lab rv" data-en="The castle and the village">Il castello e il borgo</div>
+    <h2 class="d2 rv" style="margin-top:20px;max-width:16ch" data-en="Choose <em>where</em> to sleep.">Scegliete <em>dove</em> dormire.</h2>
+    <div class="map-grid">
+      <div class="map-box rv" id="mapbox">
+        <svg viewBox="0 0 760 560" id="mapsvg" role="img" aria-label="Schema del castello e del borgo con gli alloggi">
+          <defs>
+            <pattern id="tile" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="rgba(150,70,40,.18)" stroke-width="2"/></pattern>
+            <pattern id="cob" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="rgba(29,33,22,.12)"/></pattern>
+          </defs>
+          <rect width="760" height="560" fill="#e7dfcf"/>
+          <path d="M0 470 C120 430 220 500 360 470 S620 420 760 470 V560 H0Z" fill="#d4cbb3"/>
+          <path d="M0 515 C160 490 300 540 460 510 S660 490 760 520 V560 H0Z" fill="#c9bf9f"/>
+          <g fill="#b9c08f" opacity=".55"><circle cx="70" cy="90" r="26"/><circle cx="110" cy="60" r="18"/><circle cx="680" cy="80" r="24"/><circle cx="712" cy="120" r="16"/><circle cx="60" cy="380" r="20"/><circle cx="700" cy="380" r="22"/><circle cx="640" cy="430" r="14"/></g>
+          <path d="M210 120 L470 104 L520 300 L470 380 L230 392 L176 260 Z" fill="url(#cob)" stroke="#1d2116" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="300" y="200" width="110" height="90" rx="4" fill="#efe6d4" stroke="#1d2116" stroke-width="1.5"/>
+          <text x="355" y="250" text-anchor="middle" font-family="Hanken,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#5f6550">PIAZZETTA</text>
+          <rect x="222" y="132" width="96" height="58" fill="url(#tile)" stroke="#1d2116" stroke-width="1.5"/><rect x="222" y="132" width="96" height="58" fill="rgba(180,83,44,.18)"/>
+          <rect x="400" y="120" width="78" height="66" fill="url(#tile)" stroke="#1d2116" stroke-width="1.5"/><rect x="400" y="120" width="78" height="66" fill="rgba(180,83,44,.18)"/>
+          <rect x="436" y="212" width="58" height="110" fill="url(#tile)" stroke="#1d2116" stroke-width="1.5"/><rect x="436" y="212" width="58" height="110" fill="rgba(180,83,44,.18)"/>
+          <rect x="246" y="300" width="130" height="66" fill="url(#tile)" stroke="#1d2116" stroke-width="1.5"/><rect x="246" y="300" width="130" height="66" fill="rgba(180,83,44,.18)"/>
+          <rect x="204" y="170" width="30" height="30" fill="#1d2116"/><rect x="470" y="300" width="30" height="30" fill="#1d2116"/>
+          <text x="219" y="160" text-anchor="middle" font-family="Hanken,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1" fill="#1d2116">TORRE</text>
+          <path d="M320 214 h22 v-12 l-11 -10 l-11 10 z" fill="#b4532c" opacity=".85" transform="translate(-10 -12)"/>
+          <text x="355" y="196" text-anchor="middle" font-family="Hanken,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1" fill="#1d2116">CHIESA</text>
+          <text x="360" y="86" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="22" fill="#1d2116">Il castello</text>
+          <g><rect x="560" y="170" width="90" height="56" fill="url(#tile)" stroke="#1d2116" stroke-width="1.3"/><rect x="560" y="170" width="90" height="56" fill="rgba(180,83,44,.12)"/>
+          <rect x="566" y="262" width="74" height="50" fill="url(#tile)" stroke="#1d2116" stroke-width="1.3"/><rect x="566" y="262" width="74" height="50" fill="rgba(180,83,44,.12)"/>
+          <rect x="70" y="200" width="78" height="52" fill="url(#tile)" stroke="#1d2116" stroke-width="1.3"/><rect x="70" y="200" width="78" height="52" fill="rgba(180,83,44,.12)"/><rect x="74" y="294" width="70" height="48" fill="url(#tile)" stroke="#1d2116" stroke-width="1.3"/><rect x="74" y="294" width="70" height="48" fill="rgba(180,83,44,.12)"/>
+          <rect x="560" y="330" width="60" height="40" fill="url(#tile)" stroke="#1d2116" stroke-width="1.3"/><rect x="560" y="330" width="60" height="40" fill="rgba(180,83,44,.12)"/></g>
+          <text x="604" y="150" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="20" fill="#1d2116">Il borgo</text><text x="110" y="184" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="20" fill="#1d2116">Il borgo</text>
+          <rect x="88" y="420" width="140" height="44" rx="10" fill="#8fb3c4" stroke="#1d2116" stroke-width="1.3"/>
+          <text x="158" y="447" text-anchor="middle" font-family="Hanken,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5" fill="#1d2116">PISCINA</text>
+          <path d="M120 540 C 260 470 420 540 560 470 S 720 500 760 470" fill="none" stroke="#1d2116" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+          <text x="610" y="535" font-family="Hanken,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1" fill="#1d2116">SENTIERO FRANCESCANO</text>
+          <g id="pins"></g>
+        </svg>
+        <div class="map-filter" id="mapf"><button class="on" data-f="all" data-en="All">Tutti</button><button data-f="castello" data-en="Castle">Nel castello</button><button data-f="borgo" data-en="Village">Nel borgo</button></div>
+        <div class="map-note" data-en="Indicative layout" style="right:auto;left:16px">Schema indicativo</div>
+      </div>
+      <div class="card rv" id="acard"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cfg" id="componi">
+  <div class="wrap">
+    <div class="cfg-head">
+      <div><div class="kick lab rv" style="color:#e39a6f" data-en="Plan your stay">Componi il soggiorno</div><h2 class="d2 rv" style="margin-top:20px" data-en="Tell us how you travel. <em>We suggest the room.</em>">Diteci come viaggiate. <em>La stanza ve la diciamo noi.</em></h2></div>
+      <div><p class="lead rv" data-en="Dates, guests, what you care about: the site compares the three castle rooms and the five apartments, and writes the request for you.">Date, ospiti, quello a cui tenete: il sito confronta le tre camere del castello e i cinque appartamenti, e scrive la richiesta al posto vostro.</p><p class="rv" style="margin-top:14px"><span class="bchip" data-en="In offer B">Nell'offerta B</span></p></div>
+    </div>
+
+    <div class="ai rv" id="ai">
+      <div class="ai-top"><span class="lab" data-en="Assistant · write it as you'd say it">Assistente · scrivetelo come lo direste</span><span class="bchip">Offerta B</span></div>
+      <form id="aiform" autocomplete="off"><input id="aiin" type="text" placeholder="Es. Siamo in 5 con un cane, ad agosto per 4 notti, vorremmo cucinare" aria-label="Descrivete il soggiorno"><button class="btn btn-terra" type="submit" data-en="Plan it">Componi</button></form>
+      <div class="ai-sugg" id="aisugg">
+        <button type="button">Siamo in 5 con un cane, ad agosto per 4 notti, vorremmo cucinare.</button>
+        <button type="button">Anniversario a giugno, solo noi due, 2 notti, vasca idromassaggio e vista sulle colline.</button>
+        <button type="button">Gruppo di 11 amici a settembre per un weekend, tutti nel borgo vicini.</button>
+      </div>
+      <div class="ai-out" id="aiout" aria-live="polite"><span class="av">G</span><div id="aitxt"></div></div>
+    </div>
+    <div class="saved" id="saved"></div>
+
+    <div class="cfg-grid">
+      <div class="box" id="ctl">
+        <div class="step" id="st-cal">
+          <div class="step-h"><span class="lab" data-en="Dates">Le date</span><div class="cal-nav"><button id="cprev" aria-label="Mese precedente">‹</button><button id="cnext" aria-label="Mese successivo">›</button></div></div>
+          <div class="cal" id="cal"></div>
+          <div class="step-h" style="margin:12px 0 0"><span class="lab" id="nightsl" style="color:#e39a6f"></span><output id="datesout"></output></div>
+        </div>
+        <div class="step" id="st-ppl">
+          <div class="step-h"><span class="lab" data-en="Guests">Gli ospiti</span></div>
+          <div class="steppers">
+            <div class="stp"><span><small data-en="Adults">Adulti</small></span><span class="ctrls"><button data-k="ad" data-d="-1" aria-label="meno">−</button><b id="vad">2</b><button data-k="ad" data-d="1" aria-label="più">+</button></span></div>
+            <div class="stp"><span><small data-en="Children">Bambini</small></span><span class="ctrls"><button data-k="ch" data-d="-1" aria-label="meno">−</button><b id="vch">0</b><button data-k="ch" data-d="1" aria-label="più">+</button></span></div>
+          </div>
+          <div class="chips" style="margin-top:10px"><button id="pet" type="button" data-en="With a dog or cat · €20 per stay">Con cane o gatto · 20 € a soggiorno</button></div>
+        </div>
+        <div class="step" id="st-pref">
+          <div class="step-h"><span class="lab" data-en="What matters to you">A cosa tenete</span></div>
+          <div class="chips" id="prefs">
+            <button data-p="castello" data-en="Inside the walls">Dentro le mura</button>
+            <button data-p="borgo" data-en="In the village">Nel borgo</button>
+            <button data-p="cucina" data-en="Kitchen">Cucina</button>
+            <button data-p="camino" data-en="Fireplace">Camino</button>
+            <button data-p="terrazzo" data-en="Terrace">Terrazzo</button>
+            <button data-p="idro" data-en="Hot tub">Idromassaggio</button>
+            <button data-p="vista" data-en="Hill view">Vista colline</button>
+            <button data-p="romantico" data-en="Just the two of us">Per due</button>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="combo" id="combo"></div>
+        <div class="res" id="res"></div>
+      </div>
+    </div>
+
+    <div class="sum">
+      <div class="wa">
+        <div class="wa-h"><i>G</i><div><b>Castello di Giomici</b><small data-en="WhatsApp · from the website">WhatsApp · dal sito</small></div></div>
+        <div class="bub" id="bub"></div>
+      </div>
+      <div class="sum-r">
+        <div class="tot"><span class="lab" data-en="Your request">La vostra richiesta</span><p id="sumtxt"></p></div>
+        <div class="btns">
+          <a class="btn btn-terra" id="wabtn" href="#" target="_blank" rel="noopener" data-en="Send on WhatsApp">Invia su WhatsApp</a>
+          <a class="btn btn-ghost" id="embtn" href="#" data-en="By email">Per email</a>
+          <button class="btn btn-ghost" id="save" type="button" data-en="Save and share">Salva e condividi</button>
+          <a class="btn btn-ghost" href="https://booking.passepartout.cloud/booking?oidPortale=15817&amp;lingua=it" target="_blank" rel="noopener" data-en="Book online now">Prenota subito online</a>
+        </div>
+      </div>
+    </div>
+    <p class="demo" data-en="Preview: the message goes to the castle only if you send it. Saving, sharing, the assistant and the English version are in offer B.">Anteprima: il messaggio va al castello solo se lo inviate voi. Assistente, salvataggio, link condivisibile e versione inglese sono nell'offerta B.</p>
+  </div>
+</section>
+
+<section class="day" id="giornata">
+  <div class="day-pin">
+    <div class="sky" id="sky"></div>
+    <div class="stars" id="stars"></div>
+    <div class="orb sun" id="sun"></div>
+    <div class="orb moon" id="moon"></div>
+    <svg class="hills" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path id="h1" d="M0 250 C200 200 340 260 520 230 S860 170 1040 210 S1300 240 1440 200 V420 H0Z" fill="#6f7c4e"/>
+      <path id="h2" d="M0 310 C220 270 420 330 640 300 S1020 260 1200 290 S1380 300 1440 280 V420 H0Z" fill="#4f5b33"/>
+      <g id="castle" fill="#2a2f1f">
+        <path d="M560 300 V230 h24 v-14 h10 v14 h14 v-14 h10 v14 h18 V300 Z"/>
+        <path d="M610 300 V150 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 V300 Z"/>
+        <path d="M650 300 V210 h80 V300 Z"/>
+        <path d="M730 300 V180 h6 v-8 h8 v8 h8 v-8 h8 v8 h6 V300 Z"/>
+        <path d="M770 300 V240 l20 -18 l20 18 V300 Z"/>
+        <path d="M810 300 V250 h70 V300 Z"/>
+      </g>
+      <g id="wins" fill="#ffd88a" opacity="0"><rect x="620" y="180" width="6" height="10"/><rect x="666" y="230" width="6" height="9"/><rect x="690" y="230" width="6" height="9"/><rect x="712" y="250" width="6" height="9"/><rect x="742" y="200" width="5" height="9"/><rect x="826" y="266" width="6" height="8"/><rect x="852" y="266" width="6" height="8"/><rect x="582" y="252" width="6" height="9"/></g>
+      <path id="h3" d="M0 360 C260 330 520 380 780 350 S1200 330 1440 350 V420 H0Z" fill="#353f22"/>
+    </svg>
+    <div class="day-txt">
+      <div class="clock" id="clock">9:30</div>
+      <div class="cap" id="dcap">
+        <div class="on"><h3 data-en="The village wakes up">Il borgo si sveglia</h3><p data-en="The little square, the tower, the fourteenth-century church. Coffee at the castle bar.">La piazzetta, la torre, la chiesetta. Il caffè al bar del castello, prima di partire.</p></div>
+        <div><h3 data-en="On foot, by bike, by car">A piedi, in bici, in auto</h3><p data-en="The Franciscan Way runs below the walls. Assisi, Gubbio and Perugia are day trips.">Il Sentiero Francescano passa sotto le mura. Assisi, Gubbio e Perugia si visitano in giornata.</p></div>
+        <div><h3 data-en="The pool facing the hills">La piscina sulle colline</h3><p data-en="For those who don't feel like taking the car again: water, and the valley in front.">Per chi non ha voglia di riprendere l'auto: l'acqua, e davanti la valle del Chiascio.</p></div>
+        <div><h3 data-en="Dinner at the castle">A tavola, al castello</h3><p data-en="The restaurant rooms and local produce. In the evening you stay on the hill.">Le sale del ristorante e i prodotti della zona. La sera si resta sulla collina.</p></div>
+        <div><h3 data-en="Sleeping in the castle">Si dorme nel castello</h3><p data-en="Exposed stone, wood, the silence of the Chiascio valley.">Pietra a vista, il legno, il silenzio della valle. Le finestre accese sono le vostre.</p></div>
+      </div>
+    </div>
+    <div class="day-ph" id="dph">
+      <img class="on" src="../media/foto-a8fe392393.webp" alt="La torre e la piazzetta di mattina" loading="lazy">
+      <img src="../media/foto-637f1889d1.webp" alt="Il castello sulla collina e la valle" loading="lazy">
+      <img src="../media/foto-04d9882e49.webp" alt="La piscina con vista sulle colline" loading="lazy">
+      <img src="../media/foto-ffd826c9c2.webp" alt="Cena sulla terrazza del castello al tramonto" loading="lazy">
+      <img src="../media/foto-07f20f4b7a.webp" alt="La torre illuminata di notte" loading="lazy">
+    </div>
+    <div class="day-bar" id="dbar"><span class="on">9:30</span><span>11:00</span><span>16:00</span><span>20:30</span><span>23:00</span></div>
+  </div>
+</section>
+
+<section class="svc">
+  <div class="wrap svc-grid">
+    <div class="pool zoom rv" id="pool"><img src="../media/foto-04d9882e49.webp" alt="La piscina del castello con la valle davanti" loading="lazy"><span class="tag" data-en="The pool · summer">La piscina · d'estate</span></div>
+    <div>
+      <div class="kick lab rv" data-en="In every stay">In ogni soggiorno</div>
+      <h2 class="d2 rv" style="margin-top:18px" data-en="The things you <em>won't need</em> to ask.">Le cose che <em>non dovete</em> chiedere.</h2>
+      <div class="svc-list rv">
+        <div><b data-en="Free Wi-Fi">Wi-Fi gratuito</b><span data-en="In rooms and apartments">In camere e appartamenti</span></div>
+        <div><b data-en="Online check-in">Check-in online</b><span data-en="Before you arrive">Prima dell'arrivo</span></div>
+        <div><b data-en="Reception and bar">Reception e bar</b><span data-en="Inside the castle">Dentro il castello</span></div>
+        <div><b data-en="Castle restaurant">Ristorante del castello</b><span data-en="With local produce">Con i prodotti della zona</span></div>
+        <div><b data-en="Pool">Piscina</b><span data-en="Paid access">Accesso a pagamento</span></div>
+        <div><b data-en="Pets welcome">Animali ammessi</b><span data-en="€20 per stay, paid at departure">20 € a soggiorno, alla partenza</span></div>
+        <div><b data-en="Private parking">Parcheggio riservato</b><span data-en="Outdoor; indoor on request">All'aperto; interno su richiesta</span></div>
+        <div><b data-en="Minibar and safe">Mini bar e cassaforte</b><span data-en="Kettle for tea and coffee">Bollitore per tè e caffè</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hs">
+  <div class="wrap">
+    <div class="kick lab rv" data-en="Before you">Prima di voi</div>
+    <div class="hs-row">
+      <div class="it rv"><b>XI</b><p data-en="A fortress in the Chiascio valley, built to defend it from Perugia and Assisi.">Una fortezza nella valle del Chiascio, nata per difenderla da Perugia e Assisi.</p></div>
+      <div class="it rv"><b>1160</b><p data-en="The first written record of the castle, in a bull by Frederick Barbarossa.">Il primo documento scritto sul castello, in una bolla di Federico Barbarossa.</p></div>
+      <div class="it rv"><b>1650</b><p data-en="Since then it has belonged to the Vagni family, who restored it keeping its character.">Da allora è della famiglia Vagni, che l'ha restaurato conservandone il carattere.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wed" id="matrimoni">
+  <div class="wrap">
+    <div class="wed-box rv">
+      <img src="../media/foto-ddc5fb68e0.webp" alt="Cerimonia nella piazzetta del castello" loading="lazy">
+      <div class="wed-in">
+        <div class="lab" style="color:#f0b694" data-en="Also">Anche</div>
+        <h2 class="d2" style="margin-top:14px" data-en="Weddings and <em>events.</em>">Matrimoni ed <em>eventi.</em></h2>
+        <p data-en="Civil rite in the little square, the church inside the walls, the courtyard for dinner and rooms for the guests. They have a page of their own.">Rito civile in piazzetta, la chiesa dentro le mura, la corte per la cena e le camere per gli ospiti. Hanno una pagina tutta loro.</p>
+        <div class="tags"><span data-en="Religious">Religioso</span><span data-en="Civil">Civile</span><span data-en="Medieval">Medievale</span><span data-en="Private parties">Feste private</span><span data-en="Corporate">Aziendali</span></div>
+        <a class="btn btn-terra" href="../" data-en="Go to the weddings page">Vai alla pagina matrimoni</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ct" id="contatti">
+  <div class="wrap">
+    <div class="kick lab rv" data-en="Direct request">Richiesta diretta</div>
+    <h2 class="d1 rv" style="margin-top:20px" data-en="Write <em>to us</em>,<br>not to a portal.">Scrivete <em>a noi</em>,<br>non a un portale.</h2>
+    <p class="lead rv" data-en="Dates, guests and room: we reply ourselves, on WhatsApp or by email, with availability and price.">Date, ospiti e alloggio: vi rispondiamo noi, su WhatsApp o per email, con la disponibilità e il prezzo.</p>
+    <div class="ct-acts rv"><a class="btn btn-terra" href="#componi" data-en="Plan the stay">Componi il soggiorno</a><a class="btn btn-line" href="https://wa.me/393456209737" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="ct-info rv">
+      <div><small data-en="Phone">Telefono</small><a href="tel:+393456209737">+39 345 62 09 737</a></div>
+      <div><small>Email</small><a href="mailto:info@castello-giomici.com">info@castello-giomici.com</a></div>
+      <div><small data-en="Address">Indirizzo</small><p>Piazza Sant'Atanasio 2, Loc. Giomici · 06029 Valfabbrica (PG)</p></div>
+      <div><small data-en="Book now">Prenota subito</small><a href="https://booking.passepartout.cloud/booking?oidPortale=15817&amp;lingua=it" target="_blank" rel="noopener" data-en="Online booking engine →">Motore di prenotazione →</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2027 Castello di Giomici · Valfabbrica (PG)</span><span>Anteprima di Umbra · umbragency.it</span></div></footer>
+
+<div class="abpill" id="abpill"><span>Anteprima <b>Umbra</b><span class="abx"> · cosa c'è nelle due offerte</span></span><button id="abopen" type="button">A / B</button></div>
+<div class="abd" id="abd" role="dialog" aria-modal="true" aria-label="Le due offerte">
+  <div class="abd-box">
+    <button class="x" id="abclose" aria-label="Chiudi">×</button>
+    <div class="lab" style="color:var(--terra)">Anteprima Umbra per il Castello di Giomici</div>
+    <h3 class="d3" style="margin-top:10px">Cosa vedete, e in quale offerta.</h3>
+    <p style="color:var(--mute);margin-top:10px;font-size:15px">La pagina intera è l'offerta B. Le parti con il bollino <span class="bchip">Offerta B</span> nella A non ci sono.</p>
+    <div class="abd-grid">
+      <div class="abc"><div class="lab" style="color:var(--terra)">A · Il sito su camere e appartamenti</div><div class="p">990 €</div><ul><li>Sito nuovo con camere e appartamenti al centro</li><li>Una scheda per alloggio: foto, letti, bagni, servizi</li><li>Mappa del castello e del borgo</li><li>Richiesta su WhatsApp ed email, collegamento al vostro motore online</li><li>Matrimoni ed eventi in secondo piano</li><li>Hosting, privacy, cookie e assistenza</li></ul></div>
+      <div class="abc b"><div class="lab" style="color:#d5e0b4">B · Il sito che compone il soggiorno</div><div class="p">1.490 €</div><ul><li>Tutto quello che c'è nella A</li><li>Componi il soggiorno: date, ospiti, preferenze e l'alloggio giusto</li><li>Assistente che compila tutto da una frase</li><li>Richiesta diretta già scritta, senza commissioni</li><li>Salva e condividi il soggiorno</li><li>Versione in inglese</li></ul></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return[].slice.call((c||document).querySelectorAll(s))};
+var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))},lerp=function(a,b,t){return a+(b-a)*t};
+var LANG='it';
+var T=function(it,en){return LANG==='en'?en:it};
+
+/* intro */
+var intro=$('#intro');function closeIntro(){if(intro.classList.contains('out'))return;intro.classList.add('out');setTimeout(function(){intro.remove()},1400)}
+if(RM){intro.remove()}else{setTimeout(closeIntro,2500);intro.addEventListener('click',closeIntro)}
+
+/* header + pill */
+var hdr=$('#hdr'),abp=$('#abpill'),lastY=0;
+function onHdr(y){hdr.classList.toggle('solid',y>40);if(y>lastY+2&&y>500){hdr.classList.add('hide');abp.classList.add('hide')}else if(y<lastY-2){hdr.classList.remove('hide');abp.classList.remove('hide')}lastY=y}
+
+/* reveal */
+$$('h2.d2.rv,h2.d1.rv').forEach(function(h){h.classList.remove('rv');h.classList.add('rvl');wrapLines(h)});
+function wrapLines(h){var html=h.innerHTML;h.dataset.raw=html;h.innerHTML='<span class="ln"><span>'+html+'</span></span>'}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px',threshold:0.01});
+$$('.rv,.rvl,.zoom').forEach(function(el){io.observe(el)});
+
+/* hero word fallback for browsers without background-clip:text */
+if(!(CSS.supports('-webkit-background-clip','text')||CSS.supports('background-clip','text')))$('#hword').classList.add('fallback');
+
+/* ---------------- data ---------------- */
+var U='https://www.castello-giomici.it/wp-content/uploads/elementor/thumbs/';
+var A=[
+ {id:'deluxe',w:'castello',n:'Deluxe',wh:['Camera nel castello','Room in the castle'],max:3,f:['castello','vista'],fb:'foto-530f5b41e9.webp',
+  sp:[['Ospiti','2, o 3 in alcune'],['Superficie','14 m²'],['Bagno','privato, doccia']],
+  d:['Al primo piano la pietra a vista e un’aria austera. Al secondo, più luce e la vista sulle colline.','First floor: exposed stone and an austere feel. Second floor: more light and the view of the hills.'],
+  ph:['1-scaled-p0j20cs3ualcm6ay2cdv7wczcnmlvcf999nolw4iso.jpg','2-scaled-p0j20678igcccwki4rjh8g0r6yj1dgp4wd3a8yea08.jpg','3-scaled-p0j1zt1hurubud3m9lup9jcavkbwdp8w6jyhj2xsfc.jpg'],xy:[268,160]},
+ {id:'superior',w:'castello',n:'Superior',wh:['Camera nel castello','Room in the castle'],max:2,f:['castello','idro','vista','romantico'],fb:'foto-ca5c4243db.webp',
+  sp:[['Dove','secondo piano'],['Camere','solo due'],['Bagno','idromassaggio']],
+  d:['Solo due, al secondo piano: le finestre danno sulle colline umbre e sulla corte del castello.','Only two, on the second floor: windows on the Umbrian hills and the castle courtyard.'],ph:[],xy:[438,150]},
+ {id:'family',w:'castello',n:'Family',wh:['Camera nel castello','Room in the castle'],max:6,f:['castello','famiglia'],fb:'foto-a8fe392393.webp',
+  sp:[['Ospiti','3–4, fino a 6'],['Tipo','tripla o quadrupla'],['Comunicanti','2 ambienti, 2 bagni']],
+  d:['Le più ampie, per famiglie o amici. Su richiesta anche comunicanti: due ambienti e due bagni.','The largest rooms, for families or friends. Can be connecting on request: two rooms, two bathrooms.'],
+  ph:['1-8-scaled-p0xdu7csllbelak86rhkhd1b0t7czgfs1hl9nsfaqw.jpg','2-9-scaled-p0xduftcb3mzhs7xtd57lswgda1nwqdd2ngmza2r6w.jpg','3-9-p0xdulgdg3upffzqwfkz0rh7xl9v6wzr3fdjuxue5k.jpg'],xy:[466,262]},
+ {id:'castello',w:'borgo',n:'Castello',wh:['Appartamento · il più grande','Apartment · the largest'],max:8,f:['borgo','cucina','famiglia','vista'],fb:'foto-6d4b926274.webp',
+  sp:[['Ospiti','fino a 8'],['Camere','2 + salone'],['Bagni','2']],
+  d:['Tre livelli, una grande cucina nel salone e una scala che porta fino ai tetti, con le colline davanti.','Three levels, a big kitchen in the living room and a staircase up to the roofs, hills ahead.'],
+  ph:['20230319_105430-scaled-q3scdg3os3sbc8h2c4yz072awyegck73fyqrs39vs8.jpg','20230319_105438-scaled-q3scdmok3y1bli7i9ptcznej2ni0ufx7svb65104ko.jpg','image00011-scaled-q56sw2hnv43dr34xobmun3a5o4mtkab9pai5su0lrc.jpeg'],xy:[109,226]},
+ {id:'cantina',w:'borgo',n:'Cantina',wh:['Appartamento nel borgo','Village apartment'],max:3,f:['borgo','cucina','camino','terrazzo','vista'],fb:'foto-32e1ab9a15.webp',
+  sp:[['Letti','matrimoniale + divano letto'],['Cucina','sì, sul salone'],['Esterno','ampio terrazzo']],
+  d:['Vicino alla chiesetta: salone con camino, tavolo e cucina, e un terrazzo ampio che guarda le colline.','Near the little church: living room with fireplace and kitchen, and a wide terrace facing the hills.'],
+  ph:['20220721_102443-scaled-psdual26qv0u2hxn40knxs8boy83byy92og45n2zoo.jpg','20220721_102447-scaled-psduaskw9jb4ndmpw3tohqc0g1711js3rpnzzuruaw.jpg','20220721_102627-scaled-psdube76mq4q2erbdv63l2vm3w8gyl5xioo617vsbs.jpg'],xy:[605,198]},
+ {id:'soffitta',w:'borgo',n:'Soffitta',wh:['Appartamento nel borgo','Village apartment'],max:3,f:['borgo','cucina','famiglia'],fb:'foto-4f79b2121a.webp',
+  sp:[['Letti','matrimoniale + divano letto'],['Livelli','2'],['Ideale per','coppie, o con un bimbo']],
+  d:['Su due livelli: salottino con angolo cottura sotto, camera e bagno sopra.','On two levels: small living room with kitchenette below, bedroom and bathroom above.'],
+  ph:['20230319_105133-scaled-q3sckgy9ujeg3c9sbo9m4x9apls6v52w2q8dviuzag.jpg','image00001-scaled-q56t56jc4akgazwfgrfnbai0zlpx6nhlae6maei7fs.jpeg','image00002-scaled-q56t5ezvtsw17hk53d3afqd6c2k83xf6bk1zlw5nvs.jpeg'],xy:[603,287]},
+ {id:'terrazza',w:'borgo',n:'Terrazza',wh:['Appartamento nel borgo','Village apartment'],max:4,f:['borgo','cucina','terrazzo','famiglia'],fb:'foto-ffd826c9c2.webp',
+  sp:[['Letti','1 matrimoniale, 2 singoli'],['Camere','2 + soggiorno'],['Dal castello','20 metri']],
+  d:['A venti metri dal castello: un grande soggiorno e l’angolo cottura che si apre sul terrazzo, in mezzo alla campagna.','Twenty metres from the castle: a large living room and kitchenette opening onto the terrace.'],ph:[],xy:[109,318]},
+ {id:'mansarda',w:'borgo',n:'Mansarda',wh:['Appartamento nel borgo','Village apartment'],max:2,f:['borgo','camino','cucina','romantico'],fb:'foto-530f5b41e9.webp',
+  sp:[['Letto','a baldacchino'],['Tipo','bilocale open space'],['Dal castello','20 metri']],
+  d:['Per due: il camino, il divano, il letto a baldacchino e un piccolo angolo cottura.','For two: fireplace, sofa, four-poster bed and a small kitchenette.'],ph:[],xy:[590,350]}
+];
+var FL={castello:['dentro le mura','inside the walls'],borgo:['nel borgo','in the village'],cucina:['cucina','kitchen'],camino:['camino','fireplace'],terrazzo:['terrazzo','terrace'],idro:['idromassaggio','hot tub'],vista:['vista colline','hill view'],romantico:['per due','for two'],famiglia:['per famiglie','for families']};
+function imgsOf(a){return a.ph.length?a.ph.map(function(p){return U+p}):['../media/'+a.fb]}
+function fbImg(img,a){img.onerror=function(){img.onerror=null;img.src='../media/'+a.fb}}
+
+/* ---------------- map ---------------- */
+var NS='http://www.w3.org/2000/svg',pinsG=$('#pins'),cur='castello',filt='all';
+A.forEach(function(a,i){var g=document.createElementNS(NS,'g');g.setAttribute('class','pin');g.dataset.id=a.id;g.setAttribute('transform','translate('+a.xy[0]+' '+a.xy[1]+')');g.setAttribute('tabindex','0');
+  g.innerHTML='<circle class="pulse" r="14"/><circle class="o" r="15"/><text text-anchor="middle" y="4">'+(i+1)+'</text>';
+  g.addEventListener('click',function(){showCard(a.id,true)});g.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches)showCard(a.id)});pinsG.appendChild(g)});
+$$('#mapf button').forEach(function(b){b.addEventListener('click',function(){filt=b.dataset.f;$$('#mapf button').forEach(function(x){x.classList.toggle('on',x===b)});$$('#pins .pin').forEach(function(p){var a=A.find(function(x){return x.id===p.dataset.id});p.style.opacity=(filt==='all'||a.w===filt)?1:.2});var first=A.find(function(x){return filt==='all'||x.w===filt});showCard(first.id)})});
+var cardIdx=0;
+function showCard(id,scroll){cur=id;cardIdx=0;var a=A.find(function(x){return x.id===id});var c=$('#acard');var ims=imgsOf(a);var i=A.indexOf(a)+1;
+  $$('#pins .pin').forEach(function(p){p.classList.toggle('on',p.dataset.id===id)});
+  c.innerHTML='<div class="ph">'+(a.ph.length?'':'')+'<img alt="'+a.n+'" src="'+ims[0]+'">'+(ims.length>1?'<span class="cnt">1 / '+ims.length+'</span><div class="nav2"><button data-d="-1" aria-label="Foto precedente">‹</button><button data-d="1" aria-label="Foto successiva">›</button></div>':(a.ph.length?'':'<span class="cnt">'+T('Foto in arrivo dal castello','Photos coming from the castle')+'</span>'))+'</div>'+
+   '<div class="bd"><span class="lab wh">'+i+' · '+T(a.wh[0],a.wh[1])+'</span><h3>'+a.n+'</h3><p>'+T(a.d[0],a.d[1])+'</p><div class="specs">'+a.sp.map(function(s){return'<div><small>'+s[0]+'</small><b>'+s[1]+'</b></div>'}).join('')+'</div>'+
+   '<div class="acts"><a class="btn btn-ink" href="#componi" data-pick="'+a.id+'">'+T('Chiedi disponibilità','Ask availability')+'</a><a class="btn btn-line" href="https://booking.passepartout.cloud/booking?oidPortale=15817&lingua=it" target="_blank" rel="noopener">'+T('Prenota online','Book online')+'</a></div></div>';
+  var im=$('img',c);fbImg(im,a);
+  $$('.nav2 button',c).forEach(function(b){b.addEventListener('click',function(){cardIdx=(cardIdx+ +b.dataset.d+ims.length)%ims.length;im.style.opacity=0;setTimeout(function(){im.src=ims[cardIdx];im.style.opacity=1;$('.cnt',c).textContent=(cardIdx+1)+' / '+ims.length},250)})});
+  $('[data-pick]',c).addEventListener('click',function(){S.pick=[a.id];S.manual=true;render()});
+  if(scroll&&innerWidth<1081)c.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'});
+}
+showCard('castello');
+
+/* ---------------- configurator state ---------------- */
+var S={s:null,e:null,ad:2,ch:0,pet:false,prefs:[],pick:null,manual:false};
+var today=new Date();today.setHours(0,0,0,0);
+var view=new Date(today.getFullYear(),today.getMonth(),1);
+var MN=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+var MNE=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var DW=['L','M','M','G','V','S','D'],DWE=['M','T','W','T','F','S','S'];
+function dal(d){return LANG==='en'?'from '+fmt(d):([1,8,11].indexOf(d.getDate())>=0?'dall\u2019':'dal ')+fmt(d)}
+function al(d){return LANG==='en'?'to '+fmt(d):([1,8,11].indexOf(d.getDate())>=0?'all\u2019':'al ')+fmt(d)}
+function fmt(d){return d.getDate()+' '+(LANG==='en'?MNE[d.getMonth()].slice(0,3):MN[d.getMonth()].slice(0,3))}
+function nights(){return S.s&&S.e?Math.round((S.e-S.s)/864e5):0}
+function drawCal(){var cal=$('#cal');cal.innerHTML='';
+  for(var k=0;k<2;k++){var m=new Date(view.getFullYear(),view.getMonth()+k,1);var box=document.createElement('div');box.className='cal-m';
+    var h='<h4>'+(LANG==='en'?MNE[m.getMonth()]:MN[m.getMonth()])+' '+m.getFullYear()+'</h4><div class="cal-g">'+(LANG==='en'?DWE:DW).map(function(d){return'<span>'+d+'</span>'}).join('');
+    var off=(m.getDay()+6)%7;for(var i=0;i<off;i++)h+='<i></i>';
+    var dim=new Date(m.getFullYear(),m.getMonth()+1,0).getDate();
+    for(var d=1;d<=dim;d++){var dt=new Date(m.getFullYear(),m.getMonth(),d);var c='';var t=dt.getTime();
+      if(S.s&&t===S.s.getTime())c+=' s';if(S.e&&t===S.e.getTime())c+=' e';if(S.s&&S.e&&t>S.s.getTime()&&t<S.e.getTime())c+=' in';if(S.s&&!S.e&&t===S.s.getTime())c+=' e';
+      h+='<button type="button" class="'+c+'" data-t="'+t+'"'+(dt<today?' disabled':'')+'>'+d+'</button>'}
+    box.innerHTML=h+'</div>';cal.appendChild(box)}
+  $$('#cal button').forEach(function(b){b.addEventListener('click',function(){var dt=new Date(+b.dataset.t);if(!S.s||S.e||dt<=S.s){S.s=dt;S.e=null}else{S.e=dt}render()})});
+}
+$('#cprev').addEventListener('click',function(){var p=new Date(view.getFullYear(),view.getMonth()-1,1);if(p>=new Date(today.getFullYear(),today.getMonth(),1)){view=p;drawCal()}});
+$('#cnext').addEventListener('click',function(){view=new Date(view.getFullYear(),view.getMonth()+1,1);drawCal()});
+$$('.stp button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;S[k]=clamp(S[k]+ +b.dataset.d,k==='ad'?1:0,14);S.manual=false;render()})});
+$('#pet').addEventListener('click',function(){S.pet=!S.pet;render()});
+$$('#prefs button').forEach(function(b){b.addEventListener('click',function(){var p=b.dataset.p,i=S.prefs.indexOf(p);if(i>=0)S.prefs.splice(i,1);else{S.prefs.push(p);if(p==='castello'){S.prefs=S.prefs.filter(function(x){return x!=='borgo'})}if(p==='borgo'){S.prefs=S.prefs.filter(function(x){return x!=='castello'})}}S.manual=false;render()})});
+
+/* scoring */
+function score(a,g){
+  var why=[],no=[];var sc=0;
+  if(g>a.max){return{sc:0,why:[],no:[T('fino a '+a.max+' ospiti','up to '+a.max+' guests')],fits:false}}
+  sc+=55;
+  var waste=a.max-g;sc-=Math.min(18,waste*4);
+  var want=S.prefs.slice();if(S.ch>0&&want.indexOf('famiglia')<0)want.push('famiglia');
+  want.forEach(function(p){var has=a.f.indexOf(p)>=0||(p==='castello'&&a.w==='castello')||(p==='borgo'&&a.w==='borgo');if(p==='romantico'&&g>2)return;if(has){sc+=12;why.push(T(FL[p][0],FL[p][1]))}else{sc-=8;no.push(T('senza '+FL[p][0],'no '+FL[p][1]))}});
+  if(!want.length){sc+=a.w==='castello'?6:4}
+  if(nights()>=4&&a.f.indexOf('cucina')>=0){sc+=8;if(want.indexOf('cucina')<0)why.push(T('cucina per più notti','kitchen for longer stays'))}
+  why.unshift(T('ci state in '+g,'fits '+g));
+  return{sc:clamp(Math.round(sc),5,99),why:why,no:no,fits:true};
+}
+function best(){var g=S.ad+S.ch;return A.map(function(a){var r=score(a,g);r.a=a;return r}).sort(function(x,y){return y.sc-x.sc})}
+function combo(){var g=S.ad+S.ch;var pool=A.filter(function(a){return S.prefs.indexOf('castello')>=0?a.w==='castello':S.prefs.indexOf('borgo')>=0?a.w==='borgo':true}).slice().sort(function(x,y){return y.max-x.max});
+  var pick=[],left=g;
+  // prefer biggest then fill closest
+  while(left>0&&pick.length<4){var c=pool.filter(function(a){return pick.indexOf(a)<0});if(!c.length)break;var fit=c.filter(function(a){return a.max>=left}).sort(function(x,y){return x.max-y.max})[0];var nx=fit||c[0];pick.push(nx);left-=nx.max}
+  return left<=0?pick:null}
+
+/* ---------------- render ---------------- */
+function render(){
+  var g=S.ad+S.ch;var n=nights();
+  $('#vad').textContent=S.ad;$('#vch').textContent=S.ch;$('#pet').classList.toggle('on',S.pet);
+  $$('#prefs button').forEach(function(b){b.classList.toggle('on',S.prefs.indexOf(b.dataset.p)>=0)});
+  drawCal();
+  $('#nightsl').textContent=n?(n+' '+T(n===1?'notte':'notti',n===1?'night':'nights')):(S.s?T('Scegliete la partenza','Pick departure'):T('Scegliete l’arrivo','Pick arrival'));
+  $('#datesout').textContent=S.s?(fmt(S.s)+(S.e?' → '+fmt(S.e):'')):'';
+  var R=best();var fits=R.filter(function(r){return r.fits});
+  var cb=$('#combo');var sel;
+  if(!fits.length){var c=combo();cb.classList.add('on');
+    if(c){cb.innerHTML=T('Siete in <b>'+g+'</b>: nessun alloggio da solo vi contiene tutti. Vi proponiamo <b>'+c.map(function(a){return a.n}).join(' + ')+'</b>, '+c.reduce(function(s,a){return s+a.max},0)+' posti, '+(c.every(function(a){return a.w==='borgo'})?'tutti nel borgo, vicini.':'tra castello e borgo.'),'You are <b>'+g+'</b>: no single unit fits everyone. We suggest <b>'+c.map(function(a){return a.n}).join(' + ')+'</b>.');sel=c.map(function(a){return a.id})}
+    else{cb.innerHTML=T('Per gruppi di '+g+' scriveteci: valutiamo il castello per intero.','For groups of '+g+' write to us: we can consider the whole castle.');sel=[]}
+  }else{cb.classList.remove('on');sel=(S.manual&&S.pick&&S.pick.length===1&&score(A.find(function(a){return a.id===S.pick[0]}),g).fits)?S.pick:[fits[0].a.id]}
+  S.pick=sel;
+  var res=$('#res');res.innerHTML='';
+  R.slice(0,5).forEach(function(r,i){var a=r.a;var d=document.createElement('div');d.className='ri'+(sel.indexOf(a.id)>=0?' on':'')+(r.fits?'':' out');
+    d.innerHTML='<div class="im"><img alt="" loading="lazy" src="'+imgsOf(a)[0]+'"></div><div><h4>'+a.n+'</h4><p>'+T(a.wh[0],a.wh[1])+' · '+T('fino a '+a.max,'up to '+a.max)+'</p><div class="why">'+r.why.slice(0,3).map(function(w){return'<i>'+w+'</i>'}).join('')+r.no.slice(0,1).map(function(w){return'<i class="no">'+w+'</i>'}).join('')+'</div></div><div class="sc"><b>'+(r.fits?r.sc+'%':'—')+'</b><small>'+(r.fits?T('adatto','match'):T('troppo piccolo','too small'))+'</small></div>';
+    fbImg($('img',d),a);
+    d.addEventListener('click',function(){if(!r.fits)return;S.pick=[a.id];S.manual=true;render()});res.appendChild(d)});
+  writeReq(sel,g,n);
+  // dock
+  $('#dkd').textContent=S.s&&S.e?fmt(S.s)+' – '+fmt(S.e):T('Scegliete le date','Choose dates');
+  $('#dkg').textContent=S.ad+' '+T(S.ad===1?'adulto':'adulti',S.ad===1?'adult':'adults')+(S.ch?' · '+S.ch+' '+T(S.ch===1?'bambino':'bambini',S.ch===1?'child':'children'):'')+(S.pet?' · 🐾':'');
+  $('#dkw').textContent=sel.length?sel.map(function(id){return A.find(function(a){return a.id===id}).n}).join(' + '):T('Consigliateci voi','You tell us');
+}
+var typT;
+function writeReq(sel,g,n){
+  var names=sel.map(function(id){return A.find(function(a){return a.id===id}).n});
+  var dates=S.s&&S.e?dal(S.s)+' '+al(S.e)+' '+S.e.getFullYear()+' ('+n+T(n===1?' notte':' notti',n===1?' night':' nights')+')':T('date da definire','dates to be set');
+  var who=S.ad+' '+T(S.ad===1?'adulto':'adulti',S.ad===1?'adult':'adults')+(S.ch?T(' e '+S.ch+(S.ch===1?' bambino':' bambini'),' and '+S.ch+(S.ch===1?' child':' children')):'')+(S.pet?T(', con un animale',', with a pet'):'');
+  var al=names.length?(names.length>1?T('alloggi ','units ')+names.join(' + '):(A.find(function(a){return a.n===names[0]}).w==='castello'?T('camera ','room '):T('appartamento ','apartment '))+names[0]):T('alloggio da consigliare','to be suggested');
+  $('#sumtxt').textContent=T('Soggiorno ','Stay ')+dates+', '+who+', '+al+'.';
+  var msg=T('Buongiorno, vi scrivo dal vostro sito.\n\n','Hello, I’m writing from your website.\n\n')+'📅 '+dates+'\n👥 '+who+'\n🏰 '+al.charAt(0).toUpperCase()+al.slice(1)+(S.prefs.length?'\n✦ '+S.prefs.map(function(p){return T(FL[p][0],FL[p][1])}).join(', '):'')+T('\n\nAvete disponibilità? Grazie!','\n\nIs it available? Thank you!');
+  var bub=$('#bub');clearTimeout(typT);bub.innerHTML='<span class="typing"><i></i><i></i><i></i></span>';
+  typT=setTimeout(function(){bub.textContent=msg;var sm=document.createElement('small');var d=new Date();sm.textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+' ✓✓';bub.appendChild(sm)},RM?0:420);
+  $('#wabtn').href='https://wa.me/393456209737?text='+encodeURIComponent(msg);
+  $('#embtn').href='mailto:info@castello-giomici.com?subject='+encodeURIComponent(T('Richiesta soggiorno','Stay request')+(S.s?' · '+fmt(S.s):''))+'&body='+encodeURIComponent(msg);
+}
+
+/* dock shortcuts */
+$$('#dock .f').forEach(function(f){f.addEventListener('click',function(){var t=$('#st-'+f.dataset.go);t.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'})})});
+
+/* save & share */
+function enc(o){return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function dec(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return JSON.parse(decodeURIComponent(escape(atob(s))))}
+function pack(){return{s:S.s&&S.s.getTime(),e:S.e&&S.e.getTime(),ad:S.ad,ch:S.ch,pet:S.pet,prefs:S.prefs,pick:S.pick,manual:S.manual,l:LANG}}
+function unpack(d){S.s=d.s?new Date(d.s):null;S.e=d.e?new Date(d.e):null;S.ad=d.ad||2;S.ch=d.ch||0;S.pet=!!d.pet;S.prefs=d.prefs||[];S.pick=d.pick||null;S.manual=!!d.manual;if(S.s)view=new Date(S.s.getFullYear(),S.s.getMonth(),1)}
+$('#save').addEventListener('click',function(){var data=pack();var h='#s='+enc(data);var url=location.origin+location.pathname+h;try{localStorage.setItem('giomici-stay',JSON.stringify(data))}catch(e){}history.replaceState(null,'',h);
+  var ok=function(){toast(T('Salvato. Link copiato: mandatelo a chi viaggia con voi.','Saved. Link copied: send it to your travel companions.'))};
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches)navigator.share({title:'Castello di Giomici',url:url}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(url).then(ok,ok);else ok()});
+(function(){var m=location.hash.match(/#s=([\w-]+)/),d=null,from='';if(m){try{d=dec(m[1]);from='link'}catch(e){}}if(!d){try{var l=localStorage.getItem('giomici-stay');if(l){d=JSON.parse(l);from='local'}}catch(e){}}
+  if(d){unpack(d);var sv=$('#saved');sv.classList.add('on');sv.textContent=from==='link'?'Avete aperto un soggiorno condiviso: potete cambiarlo e salvarlo di nuovo.':'Bentornati: abbiamo ripreso il soggiorno che avevate salvato.'}})();
+
+/* assistant (demo: interpreta la frase) */
+var NW={'uno':1,'una':1,'due':2,'tre':3,'quattro':4,'cinque':5,'sei':6,'sette':7,'otto':8,'nove':9,'dieci':10,'undici':11,'dodici':12};
+function num(s){return /^\d+$/.test(s)?+s:NW[s]}
+function parse(q){var s=q.toLowerCase().replace(/[’']/g,' ');var P={prefs:[]};
+  var mg=s.match(/siamo\s+(?:in\s+)?(\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici)/)||s.match(/(\d+|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici)\s+(?:persone|ospiti|amici|adulti)/)||s.match(/gruppo di\s+(\d+|\w+)/);
+  if(mg)P.g=num(mg[1]);if(/solo noi due|noi due|in due|coppia|anniversario|luna di miele|romantic/.test(s)){P.g=P.g||2;P.prefs.push('romantico')}
+  var mc=s.match(/(\d+|un|uno|due|tre|quattro)\s+(?:bambin|figli|bimb)/);if(mc){P.ch=mc[1]==='un'?1:num(mc[1])}else if(/bambin|figli|bimb/.test(s))P.ch=1;
+  if(/cane|gatto|animal|cagnolin/.test(s))P.pet=true;
+  var mn=s.match(/(\d+|una|due|tre|quattro|cinque|sei|sette)\s+nott/);if(mn)P.n=mn[1]==='una'?1:num(mn[1]);else if(/weekend|fine settimana/.test(s))P.n=2;else if(/settimana/.test(s))P.n=7;
+  MN.forEach(function(m,i){if(s.indexOf(m)>=0)P.m=i});if(P.m===undefined){if(/estate/.test(s))P.m=6;else if(/natale|capodanno/.test(s))P.m=11;else if(/primavera|pasqua/.test(s))P.m=3}
+  if(/cucin|cucinare|angolo cottura/.test(s))P.prefs.push('cucina');if(/camino|fuoco/.test(s))P.prefs.push('camino');if(/terrazz|all aperto|esterno/.test(s))P.prefs.push('terrazzo');if(/idromassaggio|vasca|jacuzzi/.test(s))P.prefs.push('idro');if(/vista|panoram|colline/.test(s))P.prefs.push('vista');
+  if(/dentro (le mura|il castello)|nel castello/.test(s))P.prefs.push('castello');if(/nel borgo|appartament|tutti vicini|vicini/.test(s))P.prefs.push('borgo');
+  return P}
+function nextStart(m,n){var y=today.getFullYear();var d=new Date(y,m,1);if(new Date(y,m+1,0)<today)d=new Date(y+1,m,1);var st=new Date(d.getFullYear(),d.getMonth(),8);while(st.getDay()!==5)st.setDate(st.getDate()+1);if(st<today){st=new Date(today);st.setDate(st.getDate()+7)}return st}
+var busy=false;
+function runAI(q){if(busy||!q.trim())return;busy=true;var out=$('#aiout'),tx=$('#aitxt');out.classList.add('on');tx.innerHTML='<span class="dots"><i></i><i></i><i></i></span>';
+  var P=parse(q);
+  setTimeout(function(){
+    var g=P.g||2;S.ch=clamp(P.ch||0,0,8);S.ad=clamp(g-S.ch,1,14);S.pet=!!P.pet;S.prefs=P.prefs.filter(function(v,i,a){return a.indexOf(v)===i});S.manual=false;
+    if(P.m!==undefined||P.n){var n=P.n||3;var st=nextStart(P.m!==undefined?P.m:today.getMonth()+1,n);S.s=st;S.e=new Date(st.getTime()+n*864e5);view=new Date(st.getFullYear(),st.getMonth(),1)}
+    render();
+    var R=best().filter(function(r){return r.fits});var c=!R.length?combo():null;
+    var art=function(a){return a.w==='castello'?T('la camera ','the ')+a.n+T('',' room'):T('l\u2019appartamento ','the ')+a.n+T('',' apartment')};var picked=c?T('gli alloggi ','')+c.map(function(a){return a.n}).join(' + '):(R[0]&&art(R[0].a));
+    var why=c?T('nessun alloggio da solo vi tiene tutti, così ve ne ho messi '+c.length+' vicini','no single unit fits you all, so I put '+c.length+' close together'):(R[0]?R[0].why.slice(1,4).join(', '):'');
+    tx.innerHTML=T('Ecco fatto: ','Done: ')+(S.s&&S.e?'<b>'+fmt(S.s)+' – '+fmt(S.e)+'</b>, ':'')+'<b>'+(S.ad+S.ch)+T(' ospiti',' guests')+'</b>'+(S.pet?T(' e un animale',' and a pet'):'')+'. '+T('Vi consiglio ','I suggest ')+picked.replace(/(\S+)$/,'<b>$1</b>')+(why?' ('+why+')':'')+'. '+T('Il messaggio per il castello è già scritto qui sotto.','The message to the castle is ready below.');
+    busy=false;
+    if(innerWidth<1081)$('#res').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});
+  },900)}
+$('#aiform').addEventListener('submit',function(e){e.preventDefault();runAI($('#aiin').value)});
+$$('#aisugg button').forEach(function(b){b.addEventListener('click',function(){var q=b.textContent,inp=$('#aiin'),i=0;(function t(){if(i<=q.length){inp.value=q.slice(0,i);i+=2;setTimeout(t,12)}else runAI(q)})()})});
+
+/* language (offer B) */
+$$('[data-en]').forEach(function(e){e.dataset.it=e.innerHTML});
+$$('#lang button').forEach(function(b){b.addEventListener('click',function(){LANG=b.dataset.l;document.documentElement.lang=LANG;$$('#lang button').forEach(function(x){x.classList.toggle('on',x===b)});
+  $$('[data-en]').forEach(function(e){var raw=LANG==='en'?e.dataset.en:e.dataset.it;if(e.classList.contains('rvl')){e.innerHTML='<span class="ln"><span>'+raw+'</span></span>'}else e.innerHTML=raw});
+  $('#aiin').placeholder=T('Es. Siamo in 5 con un cane, ad agosto per 4 notti, vorremmo cucinare','E.g. We are 5 with a dog, in August for 4 nights, we’d like to cook');
+  showCard(cur);render();toast(T('Versione italiana','English version · offer B'))})});
+// keep split headings: data-it for rvl should be the raw (without ln wrapper)
+$$('.rvl[data-en]').forEach(function(e){e.dataset.it=e.dataset.raw||e.dataset.it});
+
+/* toast */
+var tt;function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},2600)}
+
+/* A/B */
+$('#abopen').addEventListener('click',function(){$('#abd').classList.add('on')});$('#abclose').addEventListener('click',function(){$('#abd').classList.remove('on')});$('#abd').addEventListener('click',function(e){if(e.target.id==='abd')e.target.classList.remove('on')});addEventListener('keydown',function(e){if(e.key==='Escape')$('#abd').classList.remove('on')});
+
+/* scroll scenes */
+var hword=$('#hword'),himg=$('#heroimg img'),day=$('#giornata'),sky=$('#sky'),sun=$('#sun'),moon=$('#moon'),stars=$('#stars'),wins=$('#wins'),clock=$('#clock'),dcap=$$('#dcap>div'),dph=$$('#dph img'),dbar=$$('#dbar span'),pool=$('#pool img');
+var KEY=[
+ {t:9.5,top:'#9cc3df',bot:'#f1e2c4'},
+ {t:11,top:'#6fa6d4',bot:'#dfeaf0'},
+ {t:16,top:'#7aa8cf',bot:'#f4dfb8'},
+ {t:20.5,top:'#5a5f8f',bot:'#f19a63'},
+ {t:23,top:'#0e1424',bot:'#24304a'}];
+function hex(h){return[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]}
+function mix(a,b,t){a=hex(a);b=hex(b);return'rgb('+Math.round(lerp(a[0],b[0],t))+','+Math.round(lerp(a[1],b[1],t))+','+Math.round(lerp(a[2],b[2],t))+')'}
+var curD=-1,dtxt=$('.day-txt'),dbarEl=$('#dbar');
+function frame(){var y=scrollY,vh=innerHeight,vw=innerWidth;onHdr(y);
+  if(!RM){var hp=clamp(y/vh,0,1.5);hword.style.backgroundPosition=(50+hp*10)+'% '+(40+hp*30)+'%';
+    var hr=himg.parentNode.getBoundingClientRect();if(hr.top<vh&&hr.bottom>0){himg.style.transform='translateY('+((hr.top/vh)*-10)+'%) scale(1.02)'}
+    var pr=pool.parentNode.getBoundingClientRect();if(pr.top<vh&&pr.bottom>0){pool.style.transform='translateY('+((pr.top/vh)*-12)+'%)'}}
+  var r=day.getBoundingClientRect();var p=clamp(-r.top/(day.offsetHeight-vh),0,1);
+  if(r.top<vh&&r.bottom>0){
+    var f=p*(KEY.length-1);var i=Math.min(KEY.length-2,Math.floor(f));var t=f-i;var a=KEY[i],b=KEY[i+1];
+    sky.style.background='linear-gradient(180deg,'+mix(a.top,b.top,t)+' 0%,'+mix(a.bot,b.bot,t)+' 78%)';
+    var hrs=lerp(a.t,b.t,t);var hh=Math.floor(hrs),mm=Math.round((hrs-hh)*60/5)*5;if(mm===60){hh++;mm=0}clock.textContent=hh+':'+('0'+mm).slice(-2);
+    // sun arc from left (9:30) to set at ~20:30
+    var sp=clamp((hrs-8)/(20.8-8),0,1);var sx=lerp(vw*0.4,vw*0.64,sp),sy=vh*0.58-Math.sin(sp*Math.PI)*vh*0.42;
+    sun.style.transform='translate('+(sx-50)+'px,'+sy+'px)';sun.style.opacity=hrs>20.8?clamp(1-(hrs-20.8)*3,0,1):1;
+    var mp=clamp((hrs-20.6)/2.4,0,1);moon.style.opacity=mp;moon.style.transform='translate('+lerp(vw*.2,vw*.62,mp)+'px,'+lerp(vh*.5,vh*.14,mp)+'px)';
+    var tc=clamp((hrs-18.6)/1.6,0,1);dtxt.style.color=mix('#1d2116','#fbf8f2',tc);dbarEl.style.color=mix('#1d2116','#fbf8f2',Math.max(tc,.0));
+    stars.style.opacity=clamp((hrs-20.8)/1.6,0,1);wins.style.opacity=clamp((hrs-19.6)/1.4,0,1);
+    var dk=clamp((hrs-19)/4,0,1);$('#h1').setAttribute('fill',mix('#6f7c4e','#1f2a2e',dk));$('#h2').setAttribute('fill',mix('#4f5b33','#151d1f',dk));$('#h3').setAttribute('fill',mix('#353f22','#0d1314',dk));$('#castle').setAttribute('fill',mix('#2a2f1f','#0b0f12',dk));
+    var di=Math.min(4,Math.round(f));if(di!==curD){curD=di;dcap.forEach(function(c,k){c.classList.toggle('on',k===di)});dph.forEach(function(c,k){c.classList.toggle('on',k===di)});dbar.forEach(function(c,k){c.classList.toggle('on',k===di)})}
+  }
+  tick=false}
+var tick=false;addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(frame)}},{passive:true});addEventListener('resize',frame);
+render();frame();
+})();
+</script>
+</body>
+</html>
