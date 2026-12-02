@@ -86,6 +86,7 @@ section[id],footer[id]{scroll-margin-top:26px}
 .apertura__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.8s ease}
 .apertura__foto img.su{opacity:1}
 .apertura__foto img.moto{animation:lento 10s linear forwards}
+@media (max-width:700px){.apertura__foto img:first-child{object-position:16% 50%}}
 @keyframes lento{from{transform:scale(1)}to{transform:scale(1.08)}}
 .apertura::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.2) 26%,rgba(0,0,0,.3) 60%,rgba(0,0,0,.7) 100%)}
 .apertura__testo{position:relative;z-index:1;padding:0 var(--lato);margin-top:5vh;max-width:1100px}
@@ -631,13 +632,19 @@ html.js .firma.vista svg{clip-path:inset(-60% -2% -60% 0);transition:clip-path 1
   var foto=$$('.apertura__foto img'),ora=0;
   function carica(){foto.forEach(function(i){var s=i.getAttribute('data-src');if(s){i.src=s;i.removeAttribute('data-src')}})}
   if(d.readyState==='complete')carica();else addEventListener('load',carica);
-  if(foto.length>1&&!fermo){
+  function giro(){
     setInterval(function(){
       var via=foto[ora];ora=(ora+1)%foto.length;var su=foto[ora];
       if(!su.complete||!su.naturalWidth){ora=(ora+foto.length-1)%foto.length;return}
       via.classList.remove('su');su.classList.add('su','moto');
       setTimeout(function(){via.classList.remove('moto')},2000);
     },6500);
+  }
+  if(foto.length>1&&!fermo){
+    /* il giro parte quando l'intro si chiude, cosi' la prima foto e' sempre la cascata */
+    if(root.classList.contains('aperto'))giro();
+    else if('MutationObserver' in window){var mo=new MutationObserver(function(){if(root.classList.contains('aperto')){mo.disconnect();foto[0].classList.remove('moto');void foto[0].offsetWidth;foto[0].classList.add('moto');giro()}});mo.observe(root,{attributes:true,attributeFilter:['class']})}
+    else giro();
   }
 
   /* testata, barra in basso, percorso che si disegna */
